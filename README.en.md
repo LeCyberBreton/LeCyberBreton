@@ -56,7 +56,7 @@ I prefer small boats. **Data I never collect can't leak from my side**, and a fr
 
 Yes. GitHub belongs to Microsoft, and my online apps are served by Cloudflare. I am here because it costs nothing and everyone can find me.
 
-These companies deliver the pages, so they see your IP address, as any host does. What you put in the apps, however, is not sent to them.
+These companies deliver the pages, so they see your IP address, as any host does. Cloudflare also asks some browsers to report failed connections to it. What you put in the apps, however, is not sent to them.
 
 Nothing is tied to the dock: each project can be downloaded and hosted elsewhere, at your place if you like. Moving away from the giants happens in stages, and every free app used in daily life is one of them.
 
