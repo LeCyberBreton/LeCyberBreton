@@ -56,7 +56,7 @@ Je préfère les petits bateaux. **Une donnée jamais collectée ne peut pas fui
 
 Oui. GitHub appartient à Microsoft, et mes applis en ligne sont servies par Cloudflare. J'y suis parce que c'est gratuit et que tout le monde peut m'y trouver.
 
-Ces sociétés livrent les pages, et voient donc passer votre adresse IP, comme tout hébergeur. Ce que vous mettez dans les applis, en revanche, ne leur est pas envoyé.
+Ces sociétés livrent les pages, et voient donc passer votre adresse IP, comme tout hébergeur. Cloudflare demande aussi à certains navigateurs de lui signaler les connexions qui échouent. Ce que vous mettez dans les applis, en revanche, ne leur est pas envoyé.
 
 Rien n'est attaché au quai : chaque projet peut être téléchargé et hébergé ailleurs, chez vous si vous voulez. Se détacher des géants se fait par étapes, et chaque appli libre utilisée au quotidien en est une.
 
