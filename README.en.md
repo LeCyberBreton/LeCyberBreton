@@ -33,6 +33,13 @@ Groceries, coloring, drawing, making a first video game: I build small, free and
 <p><a href="https://learn-to-draw.lecyberbreton.workers.dev/"><b>Open the app</b></a><br><a href="https://github.com/LeCyberBreton/learn-to-draw">See the code</a></p>
 </td>
 </tr>
+<tr>
+<td colspan="2" align="center" valign="top">
+<a href="https://creer-mon-site-de-location.lecyberbreton.workers.dev/"><img src="creer-mon-site-de-location.svg" width="50%" alt="Créer mon site de location poster: a Breton house with lit windows, inside a web page floating on the sea"></a>
+<p><b>Create my rental website.</b> Your photos and a few simple answers become a preview of your rental's website, on your phone. <i>Prototype, in French.</i></p>
+<p><a href="https://creer-mon-site-de-location.lecyberbreton.workers.dev/"><b>Open the app</b></a><br><a href="https://github.com/LeCyberBreton/creer-mon-site-de-location">See the code</a></p>
+</td>
+</tr>
 </table>
 
 ## What you won't find here
@@ -79,7 +86,7 @@ Nothing is tied to the dock: each project can be downloaded and hosted elsewhere
 Next ports of call:
 
 1. **Drawing**, with [Learn to draw](https://learn-to-draw.lecyberbreton.workers.dev/), already under way and open to the curious.
-2. **Property management**, with a new app to come.
+2. **Renting out your place**, with [Create my rental website](https://creer-mon-site-de-location.lecyberbreton.workers.dev/), also under way.
 
 ## Come aboard
 

@@ -33,6 +33,13 @@ Faire les courses, colorier, dessiner, créer son premier jeu vidéo : je fabriq
 <p><a href="https://learn-to-draw.lecyberbreton.workers.dev/"><b>Ouvrir l'appli</b></a><br><a href="https://github.com/LeCyberBreton/learn-to-draw">Voir le code</a></p>
 </td>
 </tr>
+<tr>
+<td colspan="2" align="center" valign="top">
+<a href="https://creer-mon-site-de-location.lecyberbreton.workers.dev/"><img src="creer-mon-site-de-location.svg" width="50%" alt="Affiche de Créer mon site de location : une maison bretonne aux fenêtres allumées, dans une page web qui flotte sur la mer"></a>
+<p>Vos photos et quelques réponses simples deviennent l'aperçu du site de votre location, sur votre téléphone. <i>Prototype à essayer.</i></p>
+<p><a href="https://creer-mon-site-de-location.lecyberbreton.workers.dev/"><b>Ouvrir l'appli</b></a><br><a href="https://github.com/LeCyberBreton/creer-mon-site-de-location">Voir le code</a></p>
+</td>
+</tr>
 </table>
 
 ## Ce que vous n'y trouverez pas
@@ -79,7 +86,7 @@ Rien n'est attaché au quai : chaque projet peut être téléchargé et héberg�
 Les prochaines escales :
 
 1. **Le dessin**, avec [Apprendre à dessiner](https://learn-to-draw.lecyberbreton.workers.dev/), déjà commencée et ouverte aux curieux.
-2. **La gestion de biens immobiliers**, avec une nouvelle appli à venir.
+2. **La location de son logement**, avec [Créer mon site de location](https://creer-mon-site-de-location.lecyberbreton.workers.dev/), déjà commencée elle aussi.
 
 ## Monter à bord
 
